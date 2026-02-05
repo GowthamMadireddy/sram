@@ -1,5 +1,4 @@
-[05/02/26, 12:06:48 PM] Eshwar Krishna: ekkada code?
-[05/02/26, 12:07:55 PM] Gowtham Madireddy Gym: module Sram(
+ module Sram(
 input clk,
 input we,
 input reset,
